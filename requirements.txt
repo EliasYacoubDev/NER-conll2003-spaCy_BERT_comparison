@@ -1,0 +1,8 @@
+spacy
+datasets
+transformers
+seqeval
+scikit-learn
+pandas
+matplotlib
+jupyter

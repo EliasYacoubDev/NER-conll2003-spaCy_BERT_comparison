@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.log
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# HuggingFace cache & transformers
+**/outputs/bert/*
+!**/outputs/bert/.gitkeep
+
+# spaCy model outputs
+**/outputs/spacy/*
+!**/outputs/spacy/.gitkeep
+
+# Dataset cache (HuggingFace datasets)
+~/.cache/huggingface/
+~/.cache/torch/
+
+# Large model weights
+*.bin
+*.pt
+*.h5
+*.ckpt
+
+# Other
+*.tar.gz
+*.zip
+*.rar
